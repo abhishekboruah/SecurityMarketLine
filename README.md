@@ -1,3 +1,5 @@
+[Colab Notebook Link](https://colab.research.google.com/drive/1A_v_22y712iX5sOkkBWosWKMng5ajQn2)
+
 # Security Market Line Analysis
 
 A comprehensive financial analysis project implementing the Security Market Line (SML) model using Python to analyze the risk-return relationship of 30 Indian stocks from the NIFTY50 index.
@@ -14,7 +16,7 @@ This project demonstrates the application of the Capital Asset Pricing Model (CA
 - **Statistical Analysis**: Beta calculation, correlation analysis, and risk metrics
 - **Data Visualization**: Professional charts and graphs using matplotlib and seaborn
 
-## 📈Dataset
+## Dataset
 
 - **Period**: January 8, 2016 to November 3, 2022
 - **Frequency**: Weekly observations
@@ -71,14 +73,6 @@ The analysis provides insights into:
 - Sector-wise risk characteristics
 - Time-varying beta coefficients
 - Market volatility patterns during the analysis period
-
-## echnical Skills Demonstrated
-
-- **Programming**: Python, Pandas, NumPy
-- **Statistical Analysis**: Regression, correlation, distribution analysis
-- **Data Visualization**: Matplotlib, Seaborn
-- **Financial Modeling**: CAPM implementation
-- **Time Series Analysis**: Return calculations and trend analysis
 
 ## Project Structure
 
